@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff1f5">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Sophia’s Angels">
+  <meta name="description" content="Sophia Wijangco’s personal Sonny Angel collection archive — every series, every little angel.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Sophia Wijangco | Sonny Angel Collection</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark"><img src="images/sophia-bunny-logo.webp" alt="Pink Sonny Angel bunny logo"></div>
+      <div><p class="eyebrow">SOPHIA WIJANGCO’S LITTLE ANGEL ARCHIVE</p><h1>Sophia’s Sonny Angels</h1></div>
+      <button class="icon-button message-button" id="openLetterBtn" aria-label="Open Sophia’s letter" title="A message for Sophia">💌</button>
+      <button class="icon-button" id="manageCatalogBtn" aria-label="Manage catalogue sync" title="Manage catalogue sync">☁</button>
+      <button class="icon-button" id="refreshBtn" aria-label="Refresh catalogue" title="Refresh catalogue">↻</button>
+      <button class="icon-button" id="backupBtn" aria-label="Export collection" title="Export collection">↗</button>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="tiny-pill">♡ made with love for Sophia ♡</span>
+        <h2>Sophia’s world<br>of little angels.</h2>
+        <p>A personal keepsake of every Sonny Angel series — from the ones already in her collection to the little angels still waiting to come home.</p>
+        <button class="primary-btn" id="surpriseBtn">Meet a random angel ✧</button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="halo"></div><div class="angel-face">☺</div>
+        <div class="angel-body"></div><div class="angel-wing left"></div><div class="angel-wing right"></div>
+        <span class="spark s1">✦</span><span class="spark s2">♡</span><span class="spark s3">✧</span>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-card"><span class="stat-icon">🪽</span><strong id="ownedCount">0</strong><small>angels in Sophia’s collection</small></div>
+      <div class="stat-card"><span class="stat-icon">🌷</span><strong id="totalCount">0</strong><small>still on her wishlist</small></div>
+      <div class="stat-card progress-card"><div class="progress-head"><strong id="progressPercent">0%</strong><small>collection complete</small></div><div class="progress-track"><i id="progressBar"></i></div></div>
+    </section>
+
+    <div class="toolbar">
+      <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Find your angel..." autocomplete="off"></label>
+      <select id="filterSelect" aria-label="Filter collection"><option value="all">All angels</option><option value="owned">Owned ♡</option><option value="missing">Still dreaming</option></select>
+    </div>
+
+    <div class="catalog-tools"><span id="catalogStatus">Catalogue ready</span><a href="https://www.sonnyangel.com/en/products/" target="_blank" rel="noopener">Official catalogue ↗</a></div>
+    <nav class="year-nav" id="yearNav" aria-label="Filter by year"></nav>
+    <main id="collectionList"></main>
+
+    <footer>
+      <p>Made with ♡ especially for Sophia Wijangco</p><small>Photos you add stay on this device. Catalogue entries are loaded from catalog.json.</small>
+      <small>Category icons: OpenMoji · CC BY-SA 4.0 · <a href="https://openmoji.org/" target="_blank" rel="noopener">OpenMoji credits</a></small>
+      <small>A personal fan-made collection archive dedicated to Sophia Wijangco. Sonny Angel™ belongs to Dreams Inc.</small>
+      <a href="https://www.sonnyangel.com/en/products/" target="_blank" rel="noopener">Official Sonny Angel catalogue ↗</a>
+    </footer>
+  </div>
+
+  <dialog id="angelDialog">
+    <form method="dialog" class="dialog-card">
+      <button class="close-btn" aria-label="Close">×</button>
+      <div class="dialog-art" id="dialogArt">♡</div>
+      <p class="eyebrow" id="dialogSeries"></p>
+      <h2 id="dialogName"></h2>
+      <p id="dialogOriginalName" class="dialog-original-name"></p>
+      <p id="dialogStatus" class="dialog-status"></p>
+      <label class="note-label nickname-label">Sophia’s nickname for this angel<input type="text" id="angelNickname" maxlength="40" placeholder="Give your angel a cute nickname ♡"></label>
+      <label class="owned-toggle"><input type="checkbox" id="ownedCheckbox"><span> I have this little angel!</span></label>
+      <label class="photo-upload">Add / change figure photo<input type="file" id="photoInput" accept="image/*" capture="environment"></label>
+      <button class="remove-photo" id="removePhoto" type="button">Remove my photo</button>
+      <label class="note-label">A little note (optional)<textarea id="angelNote" rows="2" placeholder="Where did Sophia find this little angel?"></textarea></label>
+      <button class="primary-btn save-btn" id="saveAngel" type="button">Save my angel ♡</button>
+    </form>
+  </dialog>
+  <dialog id="catalogDialog">
+    <form method="dialog" class="dialog-card catalog-dialog">
+      <button class="close-btn" aria-label="Close">×</button>
+      <p class="eyebrow">SOPHIA’S COLLECTION ARCHIVE</p>
+      <h2>Update Sophia’s Catalogue</h2>
+      <p class="dialog-status">Connect a hosted catalog.json file. After you update that file on GitHub, tap Sync Now here. Your owned checklist and notes stay on this device.</p>
+      <label class="note-label">Shared catalogue URL<input id="catalogUrlInput" type="url" placeholder="https://raw.githubusercontent.com/you/repo/main/catalog.json"></label>
+      <button class="primary-btn save-btn" id="saveCatalogUrlBtn" type="button">Save URL & Sync ♡</button>
+      <button class="secondary-btn" id="syncNowBtn" type="button">Sync Now ↻</button>
+      <label class="photo-upload">Or import a catalogue JSON file<input type="file" id="catalogFileInput" accept=".json,application/json"></label>
+      <button class="secondary-btn" id="downloadCatalogBtn" type="button">Download current catalogue</button>
+      <div class="sync-help"><strong>Easy GitHub update:</strong><ol><li>Open your GitHub repository and edit <code>catalog.json</code>.</li><li>Add the new year, series and figure entries, then commit.</li><li>Paste the file's Raw URL above once and save it.</li><li>Whenever you add new collections later, just tap Sync Now.</li></ol><small>Use a public GitHub repository for a raw URL. If sync is blocked, import the updated JSON file instead.</small></div>
+    </form>
+  </dialog>
+  <dialog id="letterDialog">
+    <form method="dialog" class="dialog-card letter-dialog">
+      <button class="close-btn" aria-label="Close">×</button>
+      <div class="letter-stamp">💌</div>
+      <p class="eyebrow">A LITTLE NOTE JUST FOR YOU</p>
+      <h2 id="letterHeading">Dear Sophia,</h2>
+      <p id="letterMessage" class="letter-message">A little message for you will appear here. ♡</p>
+      <label class="note-label letter-editor-label">Write or change Sophia’s message<textarea id="letterEditor" rows="5" placeholder="Write a sweet note for Sophia..."></textarea></label>
+      <div class="letter-actions"><button class="secondary-btn" id="editLetterBtn" type="button">Edit message</button><button class="primary-btn" id="saveLetterBtn" type="button">Save message ♡</button></div>
+    </form>
+  </dialog>
+  <input type="file" id="seriesCoverInput" accept="image/*" hidden>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2709 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-28",
+  "source": "https://www.sonnyangel.com/en/products/",
+  "collections": [
+    {
+      "year": 2026,
+      "series": [
+        {
+          "name": "Cat Christmas Series",
+          "emoji": "🎄",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Snow Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Santa Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Gift Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Makeup Angel Series",
+          "emoji": "💄",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Makeup Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lipstick Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Compact Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Brush Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Summer Vacation: Sun-Kissed Style",
+          "emoji": "🏖️",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Manatee",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Octopus",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pineapple",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Shell",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Shark",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Unicorn (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Flamingo Robby (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "HIPPERS Cherry Blossom",
+          "emoji": "🌸",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Cherry Blossom Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Duck",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Sheep",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Panda",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Elephant",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Sloth",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Koala",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Mouse",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Fawn",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Strawberry Love Series",
+          "emoji": "🍓",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Strawberry Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Strawberry Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Strawberry Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Strawberry Duck",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Strawberry Sheep",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "series": [
+        {
+          "name": "Santa's Little Helper",
+          "emoji": "🎅",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Santa",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Snowman",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Gift",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Christmas Tree",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Advent Calendar 2025",
+          "emoji": "🎁",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lion",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Penguin",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Starfish",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rose",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Candy",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Carrot",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Fawn",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "French Bulldog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sunflower",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Pumpkin Patch",
+          "emoji": "🎃",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Pumpkin",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Ghost",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Black Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Witch",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Owl",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "I LOVE RAINY DAY",
+          "emoji": "☔",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Raincoat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Umbrella",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Frog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Puddle",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cloud",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Cherry Blossom: Hanami Edition",
+          "emoji": "🌸",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Duck",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sheep",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Kiss Kiss",
+          "emoji": "💋",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Heart",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rose",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Ribbon",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "series": [
+        {
+          "name": "Christmas Dinner",
+          "emoji": "🍰",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Christmas Cake",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Turkey",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pudding",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Candle",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Gift",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Dog Time",
+          "emoji": "🐶",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Shiba Inu",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "French Bulldog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dalmatian",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Toy Poodle",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dachshund",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pomeranian",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chihuahua",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pug",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Beagle",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lucky Pomeranian Blue",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lucky Pomeranian Orange",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lucky Pomeranian Pink",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Doberman (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Bull Terrier Robby (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Dinosaur",
+          "emoji": "🦕",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Tyrannosaurus",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Stegosaurus",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Triceratops",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Brachiosaurus",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pteranodon",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Spinosaurus",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "HIPPERS Looking Back",
+          "emoji": "🌼",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Elephant",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Panda",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Duck",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Fawn",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Koala",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sloth",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lion",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lop Ear Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Mouse",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Home Sweet Home",
+          "emoji": "🛁",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Bubble Bath",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sleepy Time",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cozy Reading",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Getting Ready",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Gardening",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Baking Treats",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Gifts of Love",
+          "emoji": "💝",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Love Letter",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Heart",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Ribbon",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Flower",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Gift",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "series": [
+        {
+          "name": "Charm Candy Store",
+          "emoji": "🍬",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Candy",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lollipop",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Gummy Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chocolate",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Marshmallow",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Christmas Ornament 2023",
+          "emoji": "🔔",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Santa",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Snowman",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Tree",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Winter Wonderland",
+          "emoji": "❄️",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Snow Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Snowman",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Polar Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Penguin",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Cat Life",
+          "emoji": "🐈",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Calico",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Silver Tabby",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Tuxedo",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Siamese",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "White",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Brown & Black",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Bluish Gray",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Red Tabby",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Black",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Afternoon Tea",
+          "emoji": "🫖",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Tea Time",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cake",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Macaron",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cupcake",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Strawberry",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2022,
+      "series": [
+        {
+          "name": "Love The Music",
+          "emoji": "🎵",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Piano",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Guitar",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Violin",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Drum",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Music Note",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Christmas Ornament 2022",
+          "emoji": "🎄",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Santa",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Snowman",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Bell",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Star",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Hello Jeju",
+          "emoji": "🍊",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Chocolate Pig",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Jeju Tangerine",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Camellia Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Canola Flower",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Halla Mountain",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Jeju Horse",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Enjoy the Moment",
+          "emoji": "☀️",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Enjoy Music",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Diary Time",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Close To Nature",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Easy Moment",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Spiritual Growth",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Capture Warmth",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Circus: Join the Circus Edition",
+          "emoji": "🎪",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Ringmaster",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Clown",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lion",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Elephant",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Acrobat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Refreshing Cold Drinks",
+          "emoji": "🥤",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Lemonade",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Melon Soda",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Strawberry Milk",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Blue Soda",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Orange Juice",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Creatures Series",
+          "emoji": "🧚",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Cyril",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rudie",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Richie",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Digby",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Monocat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Charlie",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pia",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rusty",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Bibi",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rill",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cilla",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Brian",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Bug's World",
+          "emoji": "🐞",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Ladybug",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Butterfly",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Bee",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dragonfly",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Beetle",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Cherry Blossom: Peaceful Spring",
+          "emoji": "🌸",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Sakura Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sakura Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sakura Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sakura Duck",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sakura Sheep",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Message of Love",
+          "emoji": "💌",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Love",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Hug",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Smile",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Thank You",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dream",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2021,
+      "series": [
+        {
+          "name": "Harvest Series",
+          "emoji": "🌽",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Corn",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pumpkin",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Apple",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Grape",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Dreaming Christmas",
+          "emoji": "🌙",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Dreaming Santa",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dreaming Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dreaming Snowman",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dreaming Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dreaming Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Halloween Series",
+          "emoji": "👻",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Ghost",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Witch",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pumpkin",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Black Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Monster",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Summer Festival",
+          "emoji": "🍧",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Yukata",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Goldfish",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Kakigori",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Fireworks",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Fan",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "The Sonny Angel Town Musicians",
+          "emoji": "🎺",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Donkey",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rooster",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Thief",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Japanese Good Luck",
+          "emoji": "🍀",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Lucky Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Mount Fuji",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Daruma",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Raccoon Dog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Guardian Dog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Ebisuten",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Cherry Blossom: Night Version",
+          "emoji": "🌙",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Night Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Night Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Night Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Night Duck",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Night Sheep",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2020,
+      "series": [
+        {
+          "name": "Christmas Presents from Sonny Angel",
+          "emoji": "🎁",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Wrapped Present",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Christmas Stocking",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Poinsettia",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Mittens",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Snow Globe",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Stuffed Robby",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Space Adventure",
+          "emoji": "🚀",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Astronaut",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Moon",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rocket",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Alien",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Star",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "In Wonderland",
+          "emoji": "🐇",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Alice",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "White Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cheshire Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Mad Hatter",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Queen",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Sky Color Series",
+          "emoji": "☁️",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Blue Sky",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sunset",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rainbow",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cloud",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sun",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Cactus Series",
+          "emoji": "🌵",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Cactus",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Succulent",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Aloe",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Prickly Pear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Blooming Cactus",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Valentine Series 2020",
+          "emoji": "💗",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Chocolate Elephant",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chocolate Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chocolate French Bulldog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chocolate Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2019,
+      "series": [
+        {
+          "name": "Christmas Series 2019",
+          "emoji": "🎄",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Santa",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Snowman",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Christmas Tree",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "NewYork Series",
+          "emoji": "🗽",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Statue of Liberty",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Taxi",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Hot Dog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Apple",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Broadway",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Circus Series",
+          "emoji": "🎠",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Lion",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Elephant",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Clown",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Ringmaster",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Acrobat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "15th Anniversary Cake",
+          "emoji": "🎂",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Blueberry Cake Sheep",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Mint Chocolate Cake Dalmatian",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Strawberry Cake Poodle",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lemon Cake Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Cherry Blossom Series",
+          "emoji": "🌸",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Cherry Blossom Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cherry Blossom Duck",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Valentine's Day Series 2019",
+          "emoji": "💝",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Chocolate Sheep",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chocolate Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chocolate Mouse",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chocolate Fawn",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2018,
+      "series": [
+        {
+          "name": "Animal Series 1",
+          "emoji": "🐰",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Elephant",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Panda",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sloth",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Tiger",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "White Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cockerel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dalmatian",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Frog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Koala",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Monkey",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Owl",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Animal Series 2",
+          "emoji": "🐭",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Mouse",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lesser Panda",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Hedgehog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Fawn",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Duck",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cow",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chameleon",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Uribou",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Skunk",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sheep",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pig",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Animal Series 3",
+          "emoji": "🦁",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Lion",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Gorilla",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Zebra",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Alpaca",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Parrot",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Hippo",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Buffalo",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Owl",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Duckbill",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Animal Series 4",
+          "emoji": "🐱",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Dog",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Fox",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Squirrel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Deer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Seal",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Summer Series 2018",
+          "emoji": "🍉",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Watermelon",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sun",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Beach",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pineapple",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Shell",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Christmas Series 2018",
+          "emoji": "🔔",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Christmas Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Church Bell",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Classic Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Classic Santa",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "series": [
+        {
+          "name": "Sweets Series",
+          "emoji": "🍰",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Strawberry Shortcake",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cream Puff",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Ice Cream",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cupcake",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pudding",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Macaron",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Valentine's Day Series 2017",
+          "emoji": "💌",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Heart",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cupid",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rose",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chocolate",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Valentine's Day Series 2018",
+          "emoji": "💗",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Pink Rabbit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Heart Bear",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Rose Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Summer Vacation Series 2017",
+          "emoji": "🏝️",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Surfing",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Pineapple",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Coconut",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Seashell",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Christmas Series 2017",
+          "emoji": "🎅",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Santa",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Snowman",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Christmas Tree",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2016,
+      "series": [
+        {
+          "name": "Christmas Series 2016",
+          "emoji": "⛄",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Santa",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Snowman",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Ladurée Pâtisserie Collection",
+          "emoji": "🍮",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Macaron Chocolat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Religieuse Cassis Violette",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Tarte Passion Framboise",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Religieuse Pistache",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Corolle Rose Framboise",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Saint-Honoré Rose Framboise",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Ispahan",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Macaron Fruits Rouges",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Macaron Citron",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Macaron Rose",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Macaron Pistache",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Macaron Menthe Glaciale",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "year": 2014,
+      "series": [
+        {
+          "name": "Okinawa Series",
+          "emoji": "🌺",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Haisai (Hello)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Masan (Yummy)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chimu Don Don (Spark Joy)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Nankuru Naisa (Don't Worry)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Yuimaru (Unity)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Chibariyo (Good Luck)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        },
+        {
+          "name": "Seoul Series",
+          "emoji": "💗",
+          "officialUrl": "https://www.sonnyangel.com/en/products/",
+          "figures": [
+            {
+              "name": "Seoul Angel",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Traditional Outfit",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Lucky Seoul",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

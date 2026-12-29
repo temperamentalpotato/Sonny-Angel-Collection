@@ -1,0 +1,21 @@
+{
+  "name": "Sophia Wijangco’s Sonny Angel Collection",
+  "short_name": "Sophia’s Angels",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff9fb",
+  "theme_color": "#fff1f5",
+  "description": "A personal Sonny Angel collection archive dedicated to Sophia Wijangco.",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
