@@ -1673,32 +1673,42 @@
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
             {
-              "name": "Dreaming Santa",
+              "name": "Sheep",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Dreaming Reindeer",
+              "name": "Tapir",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Dreaming Snowman",
+              "name": "Monkey",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Dreaming Angel",
+              "name": "Rabbit",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Dreaming Bear",
+              "name": "Fawn",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Owl",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Gingerbread Mouse (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Sleeping Robby (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
@@ -1710,11 +1720,6 @@
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
             {
-              "name": "Ghost",
-              "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
-            },
-            {
               "name": "Witch",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
@@ -1725,17 +1730,32 @@
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Black Cat",
+              "name": "Ghost",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Monster",
+              "name": "Owl",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Bat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Jack-o-Lantern Angel (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Jack-o-Lantern Robby (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
@@ -1772,7 +1792,7 @@
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Summer Festival (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
@@ -1784,12 +1804,12 @@
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
             {
-              "name": "Donkey",
+              "name": "Sonny",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Dog",
+              "name": "Donkey",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
@@ -1809,10 +1829,15 @@
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Squirrel (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
-            }
+            },
+            {
+              "name": "Robby Angel (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
           ]
         },
         {
@@ -1858,32 +1883,32 @@
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
             {
-              "name": "Night Rabbit",
+              "name": "Rabbit",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Night Cat",
+              "name": "Calico Cat",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Night Bear",
+              "name": "Goat",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Night Duck",
+              "name": "Peacock",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Night Sheep",
+              "name": "Cherry (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Robby (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
@@ -1899,6 +1924,11 @@
           "emoji": "🎁",
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
+            {
+              "name": "Stuffed Robby",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
             {
               "name": "Wrapped Present",
               "image": "",
@@ -1925,7 +1955,12 @@
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Stuffed Robby",
+              "name": "Christmas Angel (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Christmas Robby (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
@@ -1947,25 +1982,35 @@
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Rocket",
-              "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
-            },
-            {
               "name": "Alien",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Star",
+              "name": "Earth",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Sun",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
-            }
+            },
+            {
+              "name": "Rocket",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "UFO",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Robby",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
           ]
         },
         {
@@ -1974,17 +2019,7 @@
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
             {
-              "name": "Alice",
-              "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
-            },
-            {
-              "name": "White Rabbit",
-              "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
-            },
-            {
-              "name": "Cheshire Cat",
+              "name": "Sonny",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
@@ -1994,12 +2029,32 @@
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Queen",
+              "name": "Rabbit",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Card",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Cheshire Cat",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Teapot",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Humpty Dumpty (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Drink Me Robby (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
@@ -2011,12 +2066,12 @@
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
             {
-              "name": "Blue Sky",
+              "name": "Rain",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Sunset",
+              "name": "Sunny",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
@@ -2026,20 +2081,25 @@
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Cloud",
+              "name": "Cloudy",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Sun",
+              "name": "Snowy",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Thunder",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
-            }
+            },
+            {
+              "name": "Aurora (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
           ]
         },
         {
@@ -2048,32 +2108,32 @@
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
             {
-              "name": "Cactus",
+              "name": "Monkey",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Succulent",
+              "name": "Mouse",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Aloe",
+              "name": "Parrot",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Prickly Pear",
+              "name": "Rabbit",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Blooming Cactus",
+              "name": "Cactus (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Robby Angel (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
@@ -2105,7 +2165,12 @@
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Chocolate Poodle (Secret)",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Robby Angel (Secret)",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
