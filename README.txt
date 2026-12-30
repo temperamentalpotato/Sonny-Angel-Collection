@@ -82,3 +82,11 @@ NEW SOPHIA FEATURES
 - The interface uses a rounded Nunito font as a free, Sonny Angel-inspired alternative; it is not the official proprietary Sonny Angel typeface.
 - The existing figure nicknames, checklist, individual photo uploads and catalogue sync remain available.
 - Backups now include collection cover photos and Sophia's message as well as figure photos and checklist data.
+
+
+UPDATED CATALOGUE (2026-12-30)
+- This supplied catalogue contains 556 figure entries across 65 series.
+- The dashboard's total count now shows every figure listed in catalog.json, not only wishlist figures.
+- After editing catalog.json in your GitHub repository, commit the change and tap Sync Now in the app. The figure total and series totals are recalculated automatically from the synced file.
+- The official Sonny Angel website does not expose a documented public catalogue API in this app; new releases still need to be added to catalog.json before syncing.
+- Figure entries now include persistent IDs so later name edits can retain nicknames, ownership, and uploaded figure photos when the ID is kept unchanged.
