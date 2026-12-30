@@ -145,12 +145,12 @@
             {
               "name": "Monkey",
               "image": "",
-              "officialUrl": "https://www.sonnyangel.com/products/mini-figure-hippers//"
+              "officialUrl": "https://www.sonnyangel.com/products/mini-figure-hippers/"
             },
             {
               "name": "Rabbit",
               "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
+              "officialUrl": "https://www.sonnyangel.com/products/mini-figure-hippers/"
             },
             {
               "name": "Shiba Inu",
@@ -160,32 +160,32 @@
             {
               "name": "Duck",
               "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
+              "officialUrl": "https://www.sonnyangel.com/products/mini-figure-hippers/"
             },
             {
               "name": "Reindeer",
               "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
+              "officialUrl": "https://www.sonnyangel.com/products/mini-figure-hippers/"
             },
             {
               "name": "Frog",
               "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
+              "officialUrl": "https://www.sonnyangel.com/products/mini-figure-hippers/"
             },
             {
               "name": "Sheep",
               "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
+              "officialUrl": "https://www.sonnyangel.com/products/mini-figure-hippers/"
             },
             {
               "name": "Goat",
               "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
+              "officialUrl": "https://www.sonnyangel.com/products/mini-figure-hippers/"
             },
             {
               "name": "Secret",
               "image": "",
-              "officialUrl": "https://www.sonnyangel.com/en/products/"
+              "officialUrl": "https://www.sonnyangel.com/products/mini-figure-hippers/"
             }
           ]
         },
@@ -195,32 +195,42 @@
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
             {
-              "name": "Strawberry Rabbit",
+              "name": "Rabbit",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Strawberry Bear",
+              "name": "Lop Ear Rabbit",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Strawberry Cat",
+              "name": "Mouse",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Strawberry Duck",
+              "name": "Monkey",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Strawberry Sheep",
+              "name": "Fawn",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Strawberry",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
               "name": "Secret",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Strawberry Robby",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
@@ -237,32 +247,42 @@
           "officialUrl": "https://www.sonnyangel.com/en/products/",
           "figures": [
             {
-              "name": "Santa",
+              "name": "Elephant",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Snowman",
+              "name": "Dalmatian",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Reindeer",
+              "name": "Pig",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Gift",
+              "name": "Lop Ear Rabbit",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Christmas Tree",
+              "name": "Duck",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             },
             {
-              "name": "Secret",
+              "name": "Sloth",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Secret Star",
+              "image": "",
+              "officialUrl": "https://www.sonnyangel.com/en/products/"
+            },
+            {
+              "name": "Reindeer Robby",
               "image": "",
               "officialUrl": "https://www.sonnyangel.com/en/products/"
             }
